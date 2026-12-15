@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding and responsive viewport for mobile devices -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Carl Dominic Latina, an aspiring IT professional and web developer.">
+  <title>Carl Dominic Latina | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet (Requirement: linked externally) -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- External Vanilla JavaScript with defer so it runs after HTML is parsed -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- =======================================================================
+       1. HEADER & NAVIGATION BAR (<header> and <nav>)
+       Contains brand title, smooth anchor links, and dark/light theme toggle.
+       ======================================================================= -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <!-- Brand / Logo link -->
+      <a href="#home" class="brand-logo">HOME</a>
+
+      <!-- Semantic Navigation Menu -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Dark / Light Theme Toggle Button (controlled by script.js) -->
+        <button
+          type="button"
+          id="themeToggle"
+          class="theme-toggle-btn"
+          aria-label="Toggle dark or light theme"
+          aria-pressed="false"
+        >
+          Dark Mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main page content wrapped in semantic <main> -->
+  <main>
+    <!-- =====================================================================
+         HERO / HOME SECTION (<section id="home">)
+         Includes circular profile image, <h1> name, dynamic greeting,
+         welcome introduction, and call-to-action buttons.
+         ===================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-content">
+        <!-- Profile Picture: replace src with your own photo in assets/ -->
+        <div class="profile-image-wrapper">
+          <img
+            src="assets/1x1 ni dom.JPG"
+            alt="Portrait illustration of Carl Dominic Latina"
+            class="profile-avatar"
+            width="180"
+            height="180"
+          >
+        </div>
+
+        <!-- Full Name (<h1>): Edit the text below to customize the portfolio owner's name -->
+        <h1 class="hero-title">Carl Dominic Latina</h1>
+
+        <!-- Welcome Message & Short Introduction -->
+        <p class="hero-subtitle">
+          Greetings, I'm glad you checked on my portfolio! I am Carl Dominic Latina, an aspiring IT
+          professional and web developer passionate about building clean, accessible systems.
+        </p>
+
+        <!-- Call-to-Action Hyperlink Buttons -->
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2. ABOUT ME SECTION (<section id="about">)
+         Uses semantic containers, headings, paragraphs, <ul>, and <ol> lists.
+         ===================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-intro">
+          Get to know my academic journey, technical interests, and the goals driving my growth in Information Technology.
+        </p>
+
+        <div class="about-grid">
+          <!-- Personal Background Card -->
+          <div class="card">
+            <h3>PERSONAL BACKGROUND</h3>
+            <p>
+              I am a dedicated BS Information Technology student who enjoys turning real-world
+              problems into structured, user-friendly software. Whether I am designing responsive
+              interfaces or organizing relational data, I value clarity, reliability, and thoughtful design.
+            </p>
+          </div>
+
+          <!-- Educational Background Card (Paragraph + Unordered List) -->
+          <div class="card">
+            <h3>EDUCATIONAL BACKGROUND</h3>
+            <p>
+              Currently pursuing a <strong>Bachelor of Science in Information Technology (BSIT)</strong> at 
+              <strong>Polytechnic University of the Philippines</strong>, building a strong foundation across web development, databases, and systems analysis.
+            </p>
+            <ul class="styled-list">
+              <li>Web Systems &amp; Technologies (HTML5, CSS3, JavaScript)</li>
+              <li>Object-Oriented Programming &amp; Data Structures (Java, Python)</li>
+              <li>Database Management Systems &amp; SQL Query Optimization</li>
+            </ul>
+          </div>
+
+          <!-- Hobbies & Interests Card (Unordered List) -->
+          <div class="card">
+            <h3>HOBBIES &amp; INTERESTS</h3>
+            <p>Outside of coursework, I stay sharp by exploring creative and technical hobbies:</p>
+            <ul class="styled-list">
+              <li>Building small web utilities and interactive UI experiments</li>
+              <li>Multimedia editing, color grading, and visual post-processing</li>
+              <li>Learning about cybersecurity and open-source software</li>
+              <li>Reading tech blogs and documenting study notes for peers</li>
+              <li>Animating on Adobe After Effects</li>
+              <li>Playing online games to avoid burnout</li>
+            </ul>
+          </div>
+
+          <!-- Career Goals & Ambitions Card (Ordered List) -->
+          <div class="card">
+            <h3>CAREER GOALS &amp; AMBITIONS</h3>
+            <p>My step-by-step roadmap as I transition from student to industry practitioner:</p>
+            <ol class="styled-list ordered-list">
+              <li>Strengthen core proficiency in semantic HTML, modern CSS, and Vanilla JavaScript.</li>
+              <li>Complete full-stack academic capstones with clean documentation and testing.</li>
+              <li>Contribute to real-world software teams through internships and collaborative builds.</li>
+              <li>Grow into a well-rounded Software &amp; Web Developer focused on reliable, user-centered systems.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. SKILLS SECTION (<section id="skills">)
+         Includes categorized <ul> lists, visual progress bars, and a <table>.
+         ===================================================================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-intro">
+          A combination of technical foundations and collaborative soft skills developed through coursework and hands-on prototypes.
+        </p>
+
+        <!-- Categorized Lists + Visual Progress Bars -->
+        <div class="skills-layout">
+          <!-- Technical & Soft Skills Lists -->
+          <div class="card">
+            <h3>Technical Skills</h3>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Java</li>
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+
+            <h3 class="subheading-spaced">Soft Skills</h3>
+            <ul class="styled-list">
+              <li>Clear Written &amp; Verbal Communication</li>
+              <li>Analytical Problem Solving</li>
+              <li>Collaborative Teamwork &amp; Peer Support</li>
+              <li>Time Management &amp; Adaptability</li>
+            </ul>
+          </div>
+
+          <!-- Visual Progress Bars -->
+          <div class="card">
+            <h3>Proficiency Overview</h3>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>HTML5 &amp; Semantic Markup</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency 90 percent">
+                <div class="progress-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>CSS3 &amp; Responsive Layout</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency 85 percent">
+                <div class="progress-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Vanilla JavaScript</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 80 percent">
+                <div class="progress-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Java &amp; Python Programming</span>
+                <span>78%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Java and Python proficiency 78 percent">
+                <div class="progress-fill" style="width: 78%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>SQL &amp; Database Design</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="SQL proficiency 75 percent">
+                <div class="progress-fill" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Structured Skills Table (<table>, <thead>, <tbody>, <tr>, <th>, <td>) -->
+        <div class="table-wrapper card">
+          <h3>Detailed Skills Matrix</h3>
+          <div class="table-scroll">
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th scope="col">Skill Name</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">Proficiency Level</th>
+                  <th scope="col">Practical Application</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HTML5</td>
+                  <td>Frontend Web</td>
+                  <td>Proficient</td>
+                  <td>Structuring accessible, semantic portfolios and web forms</td>
+                </tr>
+                <tr>
+                  <td>CSS3</td>
+                  <td>Frontend Web</td>
+                  <td>Proficient</td>
+                  <td>Building Flexbox/Grid layouts, themes, and responsive UI</td>
+                </tr>
+                <tr>
+                  <td>JavaScript</td>
+                  <td>Frontend Web</td>
+                  <td>Proficient</td>
+                  <td>DOM manipulation, form validation, and interactive controls</td>
+                </tr>
+                <tr>
+                  <td>Java &amp; Python</td>
+                  <td>Programming</td>
+                  <td>Proficient</td>
+                  <td>Object-oriented coursework, scripting, and algorithm practice</td>
+                </tr>
+                <tr>
+                  <td>SQL</td>
+                  <td>Database</td>
+                  <td>Proficient</td>
+                  <td>Designing normalized tables and asset-tracking queries</td>
+                </tr>
+                <tr>
+                  <td>Teamwork &amp; Communication</td>
+                  <td>Soft Skill</td>
+                  <td>Proficient</td>
+                  <td>Collaborating on group prototypes and presenting project demos</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. PROJECTS / GALLERY SECTION (<section id="projects">)
+         Showcases 3 project cards with local SVG images and <figcaption>.
+         ===================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects &amp; Gallery</h2>
+        <p class="section-intro">
+          Selected academic and personal prototypes, and certifications that demonstrate the progress and accomplishments on my IT journey. 
+          Each project highlights a combination of technical skills, design principles, and problem-solving approaches.
+        </p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/Anti Cheat exam form.png"
+                alt="AegisMCQ privacy-first online exam prototype"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 1: AegisMCQ:  An Anti-Cheat exam form made for instructors &amp; teachers.
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">Web Development / UI Design</span>
+              <h3>AegisMCQ &mdash; Privacy-First Online Exam Prototype</h3>
+              <p>
+                A lightweight online assessment prototype focused on clean typography, keyboard-friendly
+                navigation, and privacy-respecting client-side exam workflows without intrusive trackers.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/inventory management system.jpg"
+                alt="Inventory management system interface mockup with QR code scanning workflow"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 2: A mobile-responsive QR code scan workflow paired with inventory management system.
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">Inventory Management System</span>
+              <h3>QR Asset-Tracking Mobile Prototype</h3>
+              <p>
+                A mobile-responsive, zero-code inventory management system design prototype enabling equipment or fixtures check-in and check-out via QR labels,
+                made with Google AppSheet.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/sss redesigned.png"
+                alt="SSS Housing Loan Application Form"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 3: SSS' Housing Loan Application Form website.
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">Web Development / UI Design</span>
+              <h3>SSS Housing Loan Application Form</h3>
+              <p>
+                From Pen-and-Paper to a Dedicated Website: A redesign of SSS' Housing Loan Application Form website, focusing on accessibility, responsive layout, and user-friendly form validation.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/IBM Certification.png"
+                alt="IBM Certification"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 4: IBM Certification
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">CERTIFICATIONS</span>
+              <h3>IBM's Introduction to Cloud Certification</h3>
+              <p>
+                Keeping My Skills Sharp and Up-To-Date: I earned IBM's Introduction to Cloud Certification, 
+                demonstrating my understanding of cloud computing concepts, services, and deployment models.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+            <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/Workato Level 1 Certification.png"
+                alt="Workato Level 1 Certification"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 5: Workato Foundations Level 1 Certification
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">CERTIFICATIONS</span>
+              <h3>Workato Foundations Level 1 Certification</h3>
+              <p>
+                Demonstrating proficiency in Workato's automation platform through the completion of the Level 1 certification.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+            <article class="project-card card">
+            <figure class="project-figure">
+              <img
+                src="assets/Workato Level 2 Certification.png"
+                alt="Workato Level 2 Certification"
+                class="project-image"
+                width="600"
+                height="360"
+              >
+              <figcaption class="project-caption">
+                Figure 6: Workato Foundations Level 2 Certification
+              </figcaption>
+            </figure>
+            <div class="project-body">
+              <span class="project-category">CERTIFICATIONS</span>
+              <h3>Workato Foundations Level 2 Certification</h3>
+              <p>
+                Taking a step further in mastering Workato's automation platform by achieving the Level 2 certification, 
+                showcasing advanced integration and workflow automation skills.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. CONTACT FORM SECTION (<section id="contact">)
+         Semantic form with required inputs and JavaScript submit handling.
+         ===================================================================== -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-intro">
+          Have a question, project idea, or collaboration opportunity? Send me a message using the form below.
+        </p>
+
+        <form id="contactForm" class="contact-form card" novalidate>
+          <div class="form-group">
+            <label for="contactName">Name</label>
+            <input
+              type="text"
+              id="contactName"
+              name="name"
+              placeholder="Enter your full name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input
+              type="email"
+              id="contactEmail"
+              name="email"
+              placeholder="you@example.com"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea
+              id="contactMessage"
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER (<footer>)
+       Contains copyright notice, quick links, and back-to-top hyperlink.
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Carl Dominic Latina. All rights reserved.</p>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#top" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
